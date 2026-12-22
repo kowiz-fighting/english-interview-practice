@@ -1,0 +1,834 @@
+[
+  {
+    "category": "开场与分点总述",
+    "order": "1",
+    "expression": "Thank you for your question.",
+    "translation": "感谢您的提问。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "开场与分点总述",
+    "order": "2",
+    "expression": "My answer is that...",
+    "translation": "我的回答是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "开场与分点总述",
+    "order": "3",
+    "expression": "There are two / three main reasons.",
+    "translation": "主要有两 / 三个原因。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "开场与分点总述",
+    "order": "4",
+    "expression": "First of all, ...",
+    "translation": "首先，……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "开场与分点总述",
+    "order": "5",
+    "expression": "In addition, ...",
+    "translation": "此外，……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "开场与分点总述",
+    "order": "6",
+    "expression": "Finally, ...",
+    "translation": "最后，……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "开场与分点总述",
+    "order": "7",
+    "expression": "That is why I think this is important for me.",
+    "translation": "这就是我认为这对我很重要的原因。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "读研动机与院校匹配",
+    "order": "1",
+    "expression": "I chose to pursue postgraduate study because I want to...",
+    "translation": "我选择读研，是因为我希望……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "读研动机与院校匹配",
+    "order": "2",
+    "expression": "My undergraduate study has given me a basic understanding of...",
+    "translation": "本科学习让我对……有了基础认识。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "读研动机与院校匹配",
+    "order": "3",
+    "expression": "However, I would like to explore this field in greater depth.",
+    "translation": "但我希望更深入地探索这一领域。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "读研动机与院校匹配",
+    "order": "4",
+    "expression": "Your university has strong research strength in...",
+    "translation": "贵校在……方面具有较强科研实力。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "读研动机与院校匹配",
+    "order": "5",
+    "expression": "This research direction is highly consistent with my interests.",
+    "translation": "这一研究方向与我的兴趣高度契合。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "读研动机与院校匹配",
+    "order": "6",
+    "expression": "It can provide me with a broader platform for academic development.",
+    "translation": "它能为我提供更广阔的学术发展平台。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "读研动机与院校匹配",
+    "order": "7",
+    "expression": "Therefore, your university is my first and most ideal choice.",
+    "translation": "因此，贵校是我的第一选择，也是最理想的选择。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业介绍与基础衔接",
+    "order": "1",
+    "expression": "My undergraduate major is [Vehicle Engineering / Mechanical Engineering].",
+    "translation": "我的本科专业是［车辆工程 / 机械工程］。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业介绍与基础衔接",
+    "order": "2",
+    "expression": "It is an interdisciplinary engineering major that combines...",
+    "translation": "这是一门融合了……的交叉工科专业。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业介绍与基础衔接",
+    "order": "3",
+    "expression": "During my undergraduate study, I systematically learned...",
+    "translation": "本科期间，我系统学习了……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业介绍与基础衔接",
+    "order": "4",
+    "expression": "These courses helped me build a solid foundation in...",
+    "translation": "这些课程帮助我在……方面打下扎实基础。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业介绍与基础衔接",
+    "order": "5",
+    "expression": "I also applied this knowledge in projects and competitions.",
+    "translation": "我还在项目和竞赛中应用了这些知识。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业介绍与基础衔接",
+    "order": "6",
+    "expression": "Therefore, the direction I am applying for is a natural extension of my previous study.",
+    "translation": "因此，我申请的方向是本科所学的自然延伸。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业名词解释",
+    "order": "1",
+    "expression": "[Term] refers to...",
+    "translation": "［术语］指的是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业名词解释",
+    "order": "2",
+    "expression": "In simple terms, it is a method / system / component used to...",
+    "translation": "简单来说，它是一种用于……的方法 / 系统 / 部件。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业名词解释",
+    "order": "3",
+    "expression": "Its main function is to...",
+    "translation": "它的主要功能是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业名词解释",
+    "order": "4",
+    "expression": "The key principle is that...",
+    "translation": "它的核心原理是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业名词解释",
+    "order": "5",
+    "expression": "A typical application can be found in...",
+    "translation": "一个典型应用场景是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "专业名词解释",
+    "order": "6",
+    "expression": "In mechanical engineering, it is important because...",
+    "translation": "在机械工程中，它重要是因为……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "科研或项目经历",
+    "order": "1",
+    "expression": "The project I would like to introduce is...",
+    "translation": "我想介绍的项目是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "科研或项目经历",
+    "order": "2",
+    "expression": "The main purpose of this project was to...",
+    "translation": "这个项目的主要目的是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "科研或项目经历",
+    "order": "3",
+    "expression": "I was mainly responsible for...",
+    "translation": "我主要负责……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "科研或项目经历",
+    "order": "4",
+    "expression": "To solve this problem, I...",
+    "translation": "为了解决这个问题，我……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "科研或项目经历",
+    "order": "5",
+    "expression": "We used [software / method] to...",
+    "translation": "我们使用［软件 / 方法］来……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "科研或项目经历",
+    "order": "6",
+    "expression": "After several rounds of testing and improvement, ...",
+    "translation": "经过多轮测试和改进，……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "科研或项目经历",
+    "order": "7",
+    "expression": "This experience improved my skills in... and taught me how to...",
+    "translation": "这段经历提升了我在……方面的能力，也让我学会了如何……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "文献阅读与科研方法",
+    "order": "1",
+    "expression": "I usually read literature related to...",
+    "translation": "我通常阅读与……相关的文献。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "文献阅读与科研方法",
+    "order": "2",
+    "expression": "I first read the abstract and conclusion to understand the main idea.",
+    "translation": "我先读摘要和结论，了解文章主旨。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "文献阅读与科研方法",
+    "order": "3",
+    "expression": "Then I focus on the research methods and innovation points.",
+    "translation": "然后重点关注研究方法和创新点。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "文献阅读与科研方法",
+    "order": "4",
+    "expression": "I take notes on key ideas, useful expressions and possible limitations.",
+    "translation": "我会记录核心观点、有用表达和可能的局限。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "文献阅读与科研方法",
+    "order": "5",
+    "expression": "This method helps me understand the research frontier more efficiently.",
+    "translation": "这种方法帮助我更高效地了解研究前沿。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "文献阅读与科研方法",
+    "order": "6",
+    "expression": "I have mastered the basic tools, and I am ready to learn more advanced methods.",
+    "translation": "我已掌握基础工具，也愿意继续学习更高级的方法。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "优点、科研品质与自我评价",
+    "order": "1",
+    "expression": "One of my biggest strengths is...",
+    "translation": "我最大的优点之一是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "优点、科研品质与自我评价",
+    "order": "2",
+    "expression": "When I start a task, I set a clear goal and divide it into smaller steps.",
+    "translation": "开始任务时，我设定清晰目标并拆分步骤。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "优点、科研品质与自我评价",
+    "order": "3",
+    "expression": "I can stay focused and pay attention to important details.",
+    "translation": "我能够保持专注并关注重要细节。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "优点、科研品质与自我评价",
+    "order": "4",
+    "expression": "I also have a strong ability to learn independently.",
+    "translation": "我还具有较强的自主学习能力。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "优点、科研品质与自我评价",
+    "order": "5",
+    "expression": "When I meet a problem, I try to find the cause before asking for help.",
+    "translation": "遇到问题时，我会先找原因，再寻求帮助。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "优点、科研品质与自我评价",
+    "order": "6",
+    "expression": "These qualities are useful for long-term research work.",
+    "translation": "这些品质对长期科研工作很有帮助。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "缺点、低分与不足解释",
+    "order": "1",
+    "expression": "I think one area I still need to improve is...",
+    "translation": "我认为自己仍需改进的一点是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "缺点、低分与不足解释",
+    "order": "2",
+    "expression": "At that time, I was mainly focused on...",
+    "translation": "当时我主要投入在……上。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "缺点、低分与不足解释",
+    "order": "3",
+    "expression": "As a result, I did not manage to balance ... very well.",
+    "translation": "因此，我没有很好地平衡……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "缺点、低分与不足解释",
+    "order": "4",
+    "expression": "I recognize that this was a weakness in my previous approach.",
+    "translation": "我认识到这是我之前做法中的一个不足。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "缺点、低分与不足解释",
+    "order": "5",
+    "expression": "To improve it, I now divide tasks into priorities and set deadlines.",
+    "translation": "为了改进，我现在会区分优先级并设置截止时间。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "缺点、低分与不足解释",
+    "order": "6",
+    "expression": "This experience has helped me become more organized and efficient.",
+    "translation": "这段经历让我变得更有条理、更高效。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "失败、困难与问题解决",
+    "order": "1",
+    "expression": "The most memorable difficulty I faced was...",
+    "translation": "我遇到过的最难忘困难是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "失败、困难与问题解决",
+    "order": "2",
+    "expression": "The main reason was that...",
+    "translation": "主要原因是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "失败、困难与问题解决",
+    "order": "3",
+    "expression": "I first analyzed the problem and identified the key cause.",
+    "translation": "我首先分析问题并找出关键原因。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "失败、困难与问题解决",
+    "order": "4",
+    "expression": "Then I made a specific plan and discussed it with my teammates / supervisor.",
+    "translation": "然后制定计划，并与队友 / 导师讨论。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "失败、困难与问题解决",
+    "order": "5",
+    "expression": "We tested the solution repeatedly and adjusted it according to the results.",
+    "translation": "我们反复测试方案并根据结果调整。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "失败、困难与问题解决",
+    "order": "6",
+    "expression": "Although the process was difficult, we finally made progress.",
+    "translation": "虽然过程困难，但我们最终取得了进展。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "失败、困难与问题解决",
+    "order": "7",
+    "expression": "The experience taught me that failure can be a useful part of learning.",
+    "translation": "这让我认识到，失败可以是学习中有价值的一部分。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "团队合作与领导力",
+    "order": "1",
+    "expression": "In a team, I usually take the role of...",
+    "translation": "在团队中，我通常承担……的角色。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "团队合作与领导力",
+    "order": "2",
+    "expression": "My main responsibility is to...",
+    "translation": "我的主要职责是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "团队合作与领导力",
+    "order": "3",
+    "expression": "A good team needs clear goals and effective communication.",
+    "translation": "一个好的团队需要清晰目标和有效沟通。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "团队合作与领导力",
+    "order": "4",
+    "expression": "I listen to different opinions and try to use each member’s strengths.",
+    "translation": "我会听取不同意见并发挥成员优势。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "团队合作与领导力",
+    "order": "5",
+    "expression": "When disagreements occur, we compare the advantages and disadvantages of each option.",
+    "translation": "出现分歧时，我们比较不同方案的优缺点。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "团队合作与领导力",
+    "order": "6",
+    "expression": "Teamwork and individual ability are complementary rather than contradictory.",
+    "translation": "团队合作与个人能力是互补关系，而不是矛盾关系。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "观点题与比较题",
+    "order": "1",
+    "expression": "In my opinion, both sides are important, but they play different roles.",
+    "translation": "在我看来，两者都重要，但作用不同。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "观点题与比较题",
+    "order": "2",
+    "expression": "On the one hand, ...",
+    "translation": "一方面，……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "观点题与比较题",
+    "order": "3",
+    "expression": "On the other hand, ...",
+    "translation": "另一方面，……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "观点题与比较题",
+    "order": "4",
+    "expression": "For example, in my project experience, ...",
+    "translation": "例如，在我的项目经历中，……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "观点题与比较题",
+    "order": "5",
+    "expression": "The key is to combine the two according to the specific situation.",
+    "translation": "关键是根据具体情况将二者结合。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "观点题与比较题",
+    "order": "6",
+    "expression": "Therefore, I would not treat them as completely separate choices.",
+    "translation": "因此，我不会把它们看成完全割裂的选择。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "导师、调剂与方向匹配",
+    "order": "1",
+    "expression": "I hope to work with a supervisor who is serious and responsible in research.",
+    "translation": "我希望与认真负责的导师开展研究。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "导师、调剂与方向匹配",
+    "order": "2",
+    "expression": "I value clear guidance, constructive feedback and respect for independent thinking.",
+    "translation": "我重视清晰指导、建设性反馈和对独立思考的尊重。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "导师、调剂与方向匹配",
+    "order": "3",
+    "expression": "If the research direction is not exactly the same as my current interest, I will first learn more about it.",
+    "translation": "如果方向与当前兴趣不完全一致，我会先深入了解。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "导师、调剂与方向匹配",
+    "order": "4",
+    "expression": "I will identify the connection between the direction and my existing foundation.",
+    "translation": "我会寻找该方向与现有基础的联系。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "导师、调剂与方向匹配",
+    "order": "5",
+    "expression": "As long as the direction is related to my development, I am willing to adapt and learn.",
+    "translation": "只要方向有利于发展，我愿意适应和学习。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "导师、调剂与方向匹配",
+    "order": "6",
+    "expression": "I will communicate actively and make a careful decision based on the overall situation.",
+    "translation": "我会主动沟通，并根据整体情况慎重决定。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "研究生规划与职业发展",
+    "order": "1",
+    "expression": "During my postgraduate study, I will first build a systematic knowledge framework.",
+    "translation": "研究生阶段，我首先建立系统知识框架。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "研究生规划与职业发展",
+    "order": "2",
+    "expression": "I will read literature regularly and understand the frontier of my field.",
+    "translation": "我会定期阅读文献，了解研究前沿。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "研究生规划与职业发展",
+    "order": "3",
+    "expression": "I will communicate with my supervisor actively and take part in research projects seriously.",
+    "translation": "我会主动与导师沟通，认真参与科研项目。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "研究生规划与职业发展",
+    "order": "4",
+    "expression": "At the same time, I will improve my practical skills and research methods.",
+    "translation": "同时，我会提升实践技能和科研方法。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "研究生规划与职业发展",
+    "order": "5",
+    "expression": "In the long term, I hope to work in the R&D department of...",
+    "translation": "长期来看，我希望进入……的研发部门。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "研究生规划与职业发展",
+    "order": "6",
+    "expression": "Whether I pursue a PhD will depend on my research performance and potential.",
+    "translation": "是否攻读博士取决于科研表现和潜力。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "英语学习与学术英语",
+    "order": "1",
+    "expression": "English is important because many valuable academic resources are published in English.",
+    "translation": "英语很重要，因为很多有价值的学术资源以英文发表。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "英语学习与学术英语",
+    "order": "2",
+    "expression": "I memorize vocabulary regularly and read articles related to my major.",
+    "translation": "我定期背词，并阅读专业相关英文文章。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "英语学习与学术英语",
+    "order": "3",
+    "expression": "Reading papers helps me improve my English and understand the research frontier.",
+    "translation": "阅读论文能提升英语，也能了解研究前沿。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "英语学习与学术英语",
+    "order": "4",
+    "expression": "My previous test score was not ideal, but I have continued improving my practical English.",
+    "translation": "我之前成绩不够理想，但一直在提升实际英语能力。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "英语学习与学术英语",
+    "order": "5",
+    "expression": "I believe I can gradually adapt to English materials in postgraduate study.",
+    "translation": "我相信能够逐步适应研究生阶段的英文材料。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "家庭、家乡、兴趣与生活平衡",
+    "order": "1",
+    "expression": "I would like to briefly introduce...",
+    "translation": "我想简单介绍一下……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "家庭、家乡、兴趣与生活平衡",
+    "order": "2",
+    "expression": "It is a place / activity / book that has influenced me because...",
+    "translation": "这是一个 / 一项 / 一本影响我的……因为……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "家庭、家乡、兴趣与生活平衡",
+    "order": "3",
+    "expression": "The most attractive part is...",
+    "translation": "最吸引我的地方是……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "家庭、家乡、兴趣与生活平衡",
+    "order": "4",
+    "expression": "It has helped me develop qualities such as...",
+    "translation": "它帮助我培养了……等品质。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "家庭、家乡、兴趣与生活平衡",
+    "order": "5",
+    "expression": "In my free time, I use it to relax and recover my energy.",
+    "translation": "空闲时间里，我用它放松并恢复精力。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "家庭、家乡、兴趣与生活平衡",
+    "order": "6",
+    "expression": "A reasonable balance helps me maintain a stable and efficient state.",
+    "translation": "合理平衡能帮助我保持稳定高效的状态。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "1",
+    "expression": "Generally speaking, I am satisfied with my performance today.",
+    "translation": "总体来说，我对今天的表现比较满意。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "2",
+    "expression": "I have tried to express my real thoughts and answer the questions clearly.",
+    "translation": "我尽量表达真实想法并清晰回答问题。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "3",
+    "expression": "However, I realize that some expressions could be more fluent.",
+    "translation": "但我也认识到部分表达还可以更流畅。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "4",
+    "expression": "I am not completely familiar with this topic, so I would not like to give an inaccurate answer.",
+    "translation": "我对这个话题还不完全熟悉，不希望给出不准确的回答。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "5",
+    "expression": "Based on my current understanding, I would say that...",
+    "translation": "基于目前理解，我会这样回答……",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "6",
+    "expression": "I will learn more about it after the interview.",
+    "translation": "面试后我会进一步学习这个问题。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "[Term]",
+    "expression": "Finite Element Analysis / Digital Twin / Robot Control",
+    "translation": "先准备一句定义，再补充作用或应用。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "[software / method]",
+    "expression": "SolidWorks / Ansys / literature review / simulation",
+    "translation": "只写自己实际接触过的工具或方法。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "[school / university]",
+    "expression": "目标院校名称",
+    "translation": "院校优势和研究方向需要提前核实。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "[research direction]",
+    "expression": "智能制造 / 机器人控制 / 车辆安全仿真",
+    "translation": "使用自己真正愿意继续学习的方向。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  },
+  {
+    "category": "面试表现与暂时不会回答",
+    "order": "[major]",
+    "expression": "你的真实本科专业",
+    "translation": "不要把申请方向写成与简历不一致的专业。",
+    "usage": "来自万能表达块文档",
+    "source_file": "保研英语面试题目分类与万能表达块.docx"
+  }
+]
